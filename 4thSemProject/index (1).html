@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heavy Metal & Groundwater Contamination in India — CGWB Data Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">Groundwater &amp; Trace-Metal Quality &middot; Government of India Survey Data</div>
+  <h1>Heavy Metal Contamination in India</h1>
+  <div class="subtitle">
+    An interactive overview built from the <b>Central Ground Water Board (CGWB)</b>'s Annual Ground Water Quality Reports
+    (2024 &amp; 2025, Ministry of Jal Shakti) and related Parliament / PIB disclosures — covering arsenic, fluoride,
+    uranium, lead and other trace-metal exceedances recorded across India's monitoring network.
+  </div>
+</header>
+
+<div class="kpi-row" id="kpiRow"></div>
+
+<main>
+  <section class="panel" id="mapPanel">
+    <h2>State-wise contamination map</h2>
+    <div class="hint">Bubble size &amp; colour reflect reported severity. Click a state for details — tap a filter to highlight a specific contaminant. Positions are geographically indicative, not a survey-grade boundary map.</div>
+    <div class="filters" id="filters"></div>
+    <div id="mapwrap">
+      <svg id="india" viewBox="0 0 500 545" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div class="tooltip" id="tooltip"></div>
+    </div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <section class="panel" id="detail">
+    <div id="detailInner">
+      <h2>National overview</h2>
+      <p class="placeholder">Loading CGWB survey data&hellip;</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="src-title">Primary sources</div>
+  <div>
+    &middot; CGWB, <a href="https://cgwb.gov.in/en/annual-ground-water-quality-report-2024" target="_blank" rel="noopener">Annual Ground Water Quality Report 2024</a>, Ministry of Jal Shakti (released Dec 2024)<br>
+    &middot; CGWB, Annual Ground Water Quality Report 2025 (2024 sampling cycle), as summarised via Parliament / press disclosures (Dec 2025)<br>
+    &middot; PIB, <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2109942" target="_blank" rel="noopener">Parliament Question — Annual Groundwater Quality Report</a><br>
+    &middot; PIB, <a href="https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1782285" target="_blank" rel="noopener">Heavy Metals in Ground Water</a> (Rajya Sabha reply)<br>
+    &middot; CGWB state-level Ground Water Quality reports (e.g. Odisha 2024) &middot; NAQUIM (National Aquifer Mapping Programme)
+  </div>
+  <div class="disclaimer">
+    This is an illustrative dashboard, not an official CGWB product. State markers are positioned by approximate geographic
+    centroid on a simplified outline (not a surveyed boundary map), and severity tiers are a qualitative synthesis of the
+    cited reports for orientation only — refer to the linked CGWB reports for exact sample counts, district-level detail
+    and BIS permissible-limit definitions before using this for technical, legal or health decisions.
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
